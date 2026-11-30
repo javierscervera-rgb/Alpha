@@ -29,15 +29,11 @@ No se han traído los tres marcos vacíos (`cuadros2.001/002/003`) que usaba el 
 
 ## Formulario de inscripción
 
-Cada inscripción se guarda en la pestaña **Inscripciones** de la [hoja de cálculo](https://docs.google.com/spreadsheets/d/1Frow9LwykxrJxQsav0mkGQFb53dFvcgI49W0u2Hv94A/edit) y llega un aviso a **secretaria@sansebastianmartir.es** (al responder, se contesta a la persona inscrita). Lo hace el script `formulario/apps-script.gs`, que se instala una vez en Google:
+Cada inscripción se añade al final de **Hoja 1** de la hoja de cálculo [Alpha enero 2027](https://docs.google.com/spreadsheets/d/1Frow9LwykxrJxQsav0mkGQFb53dFvcgI49W0u2Hv94A/edit), en las mismas columnas que usaba la web antigua, y llega un aviso a **secretaria@sansebastianmartir.es** (al responder, se contesta a la persona inscrita).
 
-1. Abre la hoja de cálculo en un ordenador → **Extensiones → Apps Script**.
-2. Borra lo que haya en `Código.gs`, pega el contenido de [`formulario/apps-script.gs`](https://raw.githubusercontent.com/javierscervera-rgb/Alpha/main/formulario/apps-script.gs) y guarda.
-3. Elige la función **probar** y pulsa **Ejecutar**. Acepta los permisos (Revisar permisos → tu cuenta → Configuración avanzada → Ir a… → Permitir). Debe aparecer la pestaña *Inscripciones* con una fila de prueba y llegar un correo a secretaría.
-4. **Implementar → Nueva implementación → Aplicación web**. *Ejecutar como:* Yo. *Quién tiene acceso:* Cualquier usuario. Pulsa **Implementar** y copia la URL que acaba en `/exec`.
-5. Pega esa URL en `me-quiero-apuntar/index.html`, en `data-endpoint="…"`.
+Lo hace el script `formulario/apps-script.gs`, instalado en la hoja como proyecto **Inscripciones web Alpha** (Extensiones → Apps Script) y publicado como aplicación web con la cuenta sansebastianmartir@gmail.com. Su URL está en `me-quiero-apuntar/index.html` (`data-endpoint`).
 
-Si más adelante cambias el script, usa **Implementar → Gestionar implementaciones → Editar → Nueva versión** para que la URL siga siendo la misma.
+Si cambias el script: pega la versión nueva en el editor, guarda y usa **Implementar → Gestionar implementaciones → Editar (lápiz) → Versión: Nueva versión → Implementar**. Así la URL no cambia y la web sigue funcionando.
 
 ## Dominio alphaensanse.es (IONOS)
 
