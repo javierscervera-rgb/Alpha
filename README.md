@@ -14,7 +14,18 @@ Estilos en `assets/css/styles.css`; cuenta atrás y envío del formulario en `as
 
 ## Imágenes y vídeo
 
-Van en `assets/img/` y `assets/video/`. Si falta alguna imagen, la página la oculta sola en lugar de mostrarla rota.
+Todas las imágenes y el vídeo de la web original están en `assets/img/` y `assets/video/`, con nombres descriptivos:
+
+| Archivo | Dónde se usa |
+|---|---|
+| `alpha-en-sanse.png` | Logotipo de la cabecera |
+| `logo-alpha.png` | Icono de la pestaña del navegador |
+| `video-poster.jpg`, `../video/alpha-sanse.mp4` | Vídeo de la portada |
+| `testimonio-karla.jpg`, `testimonio-ana.png`, `testimonio-eliana-ersys.png` | Testimonios (portada) |
+| `mesa-compartida.jpg` | Foto antes de "¿Te apuntas?" (portada) |
+| `comida.jpg`, `charla.jpg`, `debate.jpg` | Preguntas frecuentes; `charla.jpg` también en "Me quiero apuntar" |
+
+No se han traído los tres marcos vacíos (`cuadros2.001/002/003`) que usaba el editor como fondo de las tarjetas.
 
 ## Pendiente
 

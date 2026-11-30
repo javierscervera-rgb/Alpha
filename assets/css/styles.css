@@ -38,7 +38,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 a { color: inherit; }
 
@@ -72,7 +72,7 @@ a { color: inherit; }
   color: var(--ink);
   border-bottom: 1px solid var(--line);
 }
-.brand img { height: 2.75rem; width: auto; }
+.brand img { height: 2.75rem; width: auto; max-width: 60vw; object-fit: contain; }
 
 .site-header .wrap {
   display: flex;
@@ -145,7 +145,7 @@ a { color: inherit; }
 }
 
 .hero__tags {
-  margin: 1.25rem 0 0;
+  margin: clamp(1.25rem, 3.5vw, 2.5rem) 0 0;
   padding: 0;
   list-style: none;
   display: flex;
@@ -286,7 +286,7 @@ a { color: inherit; }
 }
 .value:last-child { border-bottom: 1px solid var(--line); }
 @media (min-width: 52rem) {
-  .value { grid-template-columns: 16rem minmax(0, 1fr) 14rem; }
+  .value { grid-template-columns: 16rem minmax(0, 1fr); }
 }
 .value h3 {
   margin: 0;
@@ -363,8 +363,10 @@ a { color: inherit; }
 }
 .countdown__label { width: 100%; margin: 0; font-size: var(--step-1); opacity: .85; }
 .countdown__unit {
-  min-width: 5.5rem;
-  padding: .75rem 1rem;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 8rem;
+  padding: .75rem .5rem;
   background: var(--paper);
   border-radius: .75rem;
   text-align: center;
@@ -376,7 +378,7 @@ a { color: inherit; }
   font-weight: 800;
   font-variant-numeric: tabular-nums;
 }
-.countdown__unit span { font-size: var(--step--1); opacity: .8; }
+.countdown__unit span { font-size: .8rem; opacity: .8; }
 
 .form-wrap { display: grid; gap: 3rem; }
 @media (min-width: 60rem) {
@@ -384,6 +386,7 @@ a { color: inherit; }
 }
 
 .form-side img { border-radius: 1rem; margin-top: 1.5rem; }
+@media (max-width: 59.99rem) { .form-side img { display: none; } }
 
 .form { display: grid; gap: 1.5rem; }
 
@@ -469,3 +472,10 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 }
 .field select:focus { border-color: var(--ink); outline: 2px solid var(--ink); outline-offset: 0; }
 .page-head > .wrap > p:not(.kicker):not(.countdown__label) { max-width: 52ch; }
+
+.wide-photo {
+  width: 100%;
+  height: auto;
+  max-height: 34rem;
+  object-fit: cover;
+}
