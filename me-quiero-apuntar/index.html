@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Me quiero apuntar | Alpha en Sanse</title>
+  <meta name="description" content="Inscríbete en el próximo Alpha en Sanse, que comienza el 12 de enero de 2027.">
+  <meta property="og:title" content="Me quiero apuntar a Alpha">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/img/logo.png" alt="Alpha en Sanse" onerror="this.replaceWith('Alpha Sanse')"></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="../">Inicio</a>
+        <a href="../descripcion/">Preguntas frecuentes</a>
+        <a class="btn" href="./" aria-current="page">Me quiero apuntar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Comenzamos el próximo Alpha el 12 de enero de 2027</h1>
+        <p>Este curso está lleno, comenzaremos el próximo en enero de 2027 y las inscripciones estarán abiertas a partir de mayo de 2026.</p>
+
+        <div class="countdown" data-countdown="2027-01-12T21:00:00+01:00" role="timer" aria-label="Tiempo que queda para el próximo Alpha">
+          <p class="countdown__label">Quedan…</p>
+          <div class="countdown__unit"><b data-d>–</b><span>días</span></div>
+          <div class="countdown__unit"><b data-h>–</b><span>horas</span></div>
+          <div class="countdown__unit"><b data-m>–</b><span>minutos</span></div>
+          <div class="countdown__unit"><b data-s>–</b><span>segundos</span></div>
+        </div>
+        <p data-countdown-done hidden style="margin-top:2rem;font-size:1.35rem;font-weight:600">Ya hemos comenzado ALPHA</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap form-wrap">
+        <div class="form-side prose">
+          <h2>Formulario de inscripción</h2>
+          <p>Contáctenos</p>
+          <img src="../assets/img/apuntar.jpg" alt="" onerror="this.remove()">
+        </div>
+
+        <div>
+          <form class="form" data-signup
+                data-endpoint="https://formsubmit.co/ajax/TU_CORREO@ejemplo.com">
+            <input type="hidden" name="_subject" value="Nueva inscripción en Alpha Sanse">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="Nombre" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="correo">Correo</label>
+              <input id="correo" name="Correo" type="email" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="Teléfono" type="tel" autocomplete="tel">
+            </div>
+
+            <div class="field">
+              <label for="edad">Edad aprox.</label>
+              <select id="edad" name="Edad">
+                <option value="">Elige una opción</option>
+                <option>15-25</option>
+                <option>25-35</option>
+                <option>35-50</option>
+                <option>Más de 50</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="comentarios">Comentarios, alergias, etc.</label>
+              <textarea id="comentarios" name="Comentarios"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="acompanante">¿Vienes con algún amigo/pareja/grupo?</label>
+              <textarea id="acompanante" name="Viene con" style="min-height:4.5rem"></textarea>
+            </div>
+
+            <fieldset class="field">
+              <legend>Selecciona lo que mejor describa tu situación para hacer Alpha</legend>
+              <div class="choices">
+                <label class="choice"><input type="checkbox" name="Situación[]" value="Me han invitado a hacer Alpha y quiero conocerlo"> Me han invitado a hacer Alpha y quiero conocerlo</label>
+                <label class="choice"><input type="checkbox" name="Situación[]" value="No estoy bautizado y quiero hacerlo"> No estoy bautizado y quiero hacerlo</label>
+                <label class="choice"><input type="checkbox" name="Situación[]" value="Aún no he hecho la Comunión y me gustaría prepararme"> Aún no he hecho la Comunión y me gustaría prepararme</label>
+                <label class="choice"><input type="checkbox" name="Situación[]" value="Quiero hacer la Confirmación y por eso me apunto"> Quiero hacer la Confirmación y por eso me apunto</label>
+              </div>
+            </fieldset>
+
+            <div>
+              <button class="btn" type="submit">Enviar mensaje</button>
+            </div>
+          </form>
+
+          <div class="form-status form-status--ok" data-status-ok hidden role="status">
+            Gracias por contactarnos.
+            <p>Le responderemos lo antes posible.</p>
+          </div>
+          <div class="form-status form-status--error" data-status-error hidden role="alert">
+            Se ha producido un error al enviar su mensaje.
+            <p>Inténtelo más tarde.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Pie">
+        <a href="../">Inicio</a>
+        <a href="../descripcion/">Preguntas frecuentes</a>
+        <a href="./">Me quiero apuntar</a>
+      </nav>
+      <p>Alpha en Sanse</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
