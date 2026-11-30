@@ -12,6 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="../assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -46,14 +48,14 @@
 
     <section class="section">
       <div class="wrap form-wrap">
-        <div class="form-side prose">
+        <div class="form-side prose reveal">
           <h2>Formulario de inscripción</h2>
           <p>Contáctenos</p>
           <img src="../assets/img/charla.jpg" width="1920" height="1273" alt="Una persona viendo una charla de Alpha en una tableta" loading="lazy">
         </div>
 
         <div>
-          <form class="form" data-signup
+          <form class="form reveal" style="--d:.1s" data-signup
                 data-endpoint="https://formsubmit.co/ajax/TU_CORREO@ejemplo.com">
             <input type="hidden" name="_subject" value="Nueva inscripción en Alpha Sanse">
             <input type="hidden" name="_template" value="table">
@@ -134,6 +136,5 @@
     </div>
   </footer>
 
-  <script src="../assets/js/main.js"></script>
 </body>
 </html>

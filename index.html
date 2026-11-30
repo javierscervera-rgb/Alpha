@@ -13,6 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -31,11 +33,11 @@
   <main id="contenido">
     <section class="hero">
       <div class="wrap">
-        <h1 class="hero__word">Explora</h1>
+        <h1 class="hero__word" aria-label="Explora"><span aria-hidden="true"><span class="ltr" style="--i:0">E</span><span class="ltr" style="--i:1">x</span><span class="ltr" style="--i:2">p</span><span class="ltr" style="--i:3">l</span><span class="ltr" style="--i:4">o</span><span class="ltr" style="--i:5">r</span><span class="ltr" style="--i:6">a</span></span></h1>
         <ul class="hero__tags" aria-label="Lo que exploramos">
-          <li>fe,</li>
-          <li>sentido,</li>
-          <li>vida</li>
+          <li style="--i:0"><span class="tag">fe</span>,</li>
+          <li style="--i:1"><span class="tag">sentido</span>,</li>
+          <li style="--i:2"><span class="tag">vida</span></li>
         </ul>
         <div class="hero__next">
           <p>Comenzamos el próximo Alpha el <strong>12 de enero de 2027</strong></p>
@@ -49,8 +51,8 @@
 
     <section class="section section--mist">
       <div class="wrap split">
-        <h2>¿Por qué Alpha?</h2>
-        <div class="prose">
+        <h2 class="reveal">¿Por qué Alpha?</h2>
+        <div class="prose reveal" style="--d:.1s">
           <p>Creemos que todo el mundo debería de tener la oportunidad de hacer preguntas, de compartir su punto de vista, de explorar su fe; da igual de dónde venga.</p>
           <p>Alpha ofrece la oportunidad de hacer esto mismo. De una forma informal, amistosa y en un ambiente abierto y relajado. No se puede obligar a nadie a creer en algo y nos hemos dado cuenta a lo largo de los años que si recibimos con hospitalidad y dejando que nuestros invitados sean ellos mismos, damos la oportunidad de que sus vidas sean transformadas completamente.</p>
         </div>
@@ -60,73 +62,98 @@
     <section class="section">
       <div class="wrap">
         <div class="split">
-          <h2>¿Cuál es la historia?</h2>
-          <div class="prose">
+          <h2 class="reveal">¿Cuál es la historia?</h2>
+          <div class="prose reveal" style="--d:.1s">
             <p>Millones de personas han probado Alpha en más de 169 países, y ha sido traducido a 122 idiomas diferentes.</p>
             <p>Empezó como un curso de corta duración que se impartía en HTB en Londres. No fue hasta 1990 que Nicky Gumbel tomó el control y dio forma a lo que hoy se conoce como Alpha, y fue ahí cuando se dio cuenta de que mucha gente quería explorar la fe, sentido y vida. Ahora Alpha se realiza a nivel mundial y está cambiando vidas.</p>
           </div>
         </div>
         <ul class="facts">
-          <li><b>169</b><span>países</span></li>
-          <li><b>122</b><span>idiomas</span></li>
-          <li><b>1990</b><span>Nicky Gumbel le da su forma actual</span></li>
+          <li class="reveal"><b data-count="169">169</b><span>países</span></li>
+          <li class="reveal" style="--d:.12s"><b data-count="122">122</b><span>idiomas</span></li>
+          <li class="reveal" style="--d:.24s"><b data-count="1990" data-from="1950">1990</b><span>Nicky Gumbel le da su forma actual</span></li>
         </ul>
       </div>
     </section>
 
     <section class="section section--mist">
       <div class="wrap split">
-        <h2>Quién, cuándo, dónde</h2>
+        <h2 class="reveal">Quién, cuándo, dónde</h2>
         <ul class="who">
-          <li>Alpha es una iniciativa de algunos vecinos de Sanse que han experimentado un cambio en su vida y quieren compartirlo con los demás.</li>
-          <li>Actualmente estamos haciendo dos cursos Alpha para padres y para jóvenes.</li>
-          <li>Comenzaremos el siguiente Alpha el <span class="date">12 de enero de 2027</span></li>
+          <li class="reveal">Alpha es una iniciativa de algunos vecinos de Sanse que han experimentado un cambio en su vida y quieren compartirlo con los demás.</li>
+          <li class="reveal" style="--d:.12s">Actualmente estamos haciendo dos cursos Alpha para padres y para jóvenes.</li>
+          <li class="reveal" style="--d:.24s">Comenzaremos el siguiente Alpha el <span class="date">12 de enero de 2027</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="section gallery-section">
-      <div class="wrap">
-        <h2>Testimonios</h2>
-        <div class="gallery">
-          <img src="assets/img/testimonio-karla.jpg" width="558" height="370" alt="Karla: Para mí Alpha significó dos cosas: confirmación de que hay un Dios maravilloso que tiene cosas maravillosas para mí y reencuentro conmigo misma. Ahora sigo experimentando cosas nuevas, como el sentirme en familia y poder servir a otros.">
-          <img src="assets/img/testimonio-ana.png" width="558" height="370" alt="Ana: «Alpha» te cambia la perspectiva de las cosas, entiendes cosas que antes no entendías, encuentras gente maravillosa, te responde preguntas, ¡te ayuda a conocer tu propósito de vida!, y tantas cosas más." loading="lazy">
-          <img src="assets/img/testimonio-eliana-ersys.png" width="559" height="371" alt="Eliana y Ersys: «Fuimos invitados a participar en Alpha, fuimos sin saber a lo que íbamos y enseguida nos sentimos bienvenidos en un lugar donde nadie nos conocía. A pesar de que no sabíamos de qué se trataría, el encuentro de cada martes a las 21 h nos hacía llenar de expectativa. Os invito a todos a participar en esta experiencia maravillosa.»" loading="lazy">
+    <section class="section">
+      <div class="wrap split">
+        <h2 class="reveal">Testimonios</h2>
+        <div class="carousel reveal" style="--d:.1s" data-carousel data-interval="6000" aria-roledescription="carrusel" aria-label="Testimonios">
+          <div class="carousel__viewport" aria-live="off">
+            <div class="carousel__track">
+              <figure class="carousel__slide testimonial" data-label="Testimonio de Karla">
+                <img src="assets/img/testimonio-karla.jpg" width="558" height="370" alt="Karla: Para mí Alpha significó dos cosas: confirmación de que hay un Dios maravilloso que tiene cosas maravillosas para mí y reencuentro conmigo misma. Ahora sigo experimentando cosas nuevas, como el sentirme en familia y poder servir a otros.">
+              </figure>
+              <figure class="carousel__slide testimonial" data-label="Testimonio de Ana">
+                <img src="assets/img/testimonio-ana.png" width="558" height="370" alt="Ana: «Alpha» te cambia la perspectiva de las cosas, entiendes cosas que antes no entendías, encuentras gente maravillosa, te responde preguntas, ¡te ayuda a conocer tu propósito de vida!, y tantas cosas más.">
+              </figure>
+              <figure class="carousel__slide testimonial" data-label="Testimonio de Eliana y Ersys">
+                <img src="assets/img/testimonio-eliana-ersys.png" width="559" height="371" alt="Eliana y Ersys: «Fuimos invitados a participar en Alpha, fuimos sin saber a lo que íbamos y enseguida nos sentimos bienvenidos en un lugar donde nadie nos conocía. A pesar de que no sabíamos de qué se trataría, el encuentro de cada martes a las 21 h nos hacía llenar de expectativa. Os invito a todos a participar en esta experiencia maravillosa.»">
+              </figure>
+            </div>
+          </div>
+          <div class="carousel__controls">
+            <button type="button" class="carousel__btn" data-prev aria-label="Testimonio anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="carousel__dots"></div>
+            <button type="button" class="carousel__btn" data-next aria-label="Testimonio siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            <button type="button" class="carousel__btn" data-toggle aria-label="Pausar el pase automático"><svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--mist">
+    <section class="section values-band">
       <div class="wrap">
-        <h2>Alpha es…</h2>
-        <ul class="values">
-          <li class="value">
-            <h3>Real</h3>
-            <p>Alpha presenta la realidad de nuestras preguntas y de quién es Jesús. En Alpha somos abiertos y auténticos, y esto permite a los invitados ser ellos mismos.</p>
-          </li>
-          <li class="value">
-            <h3>Relacional</h3>
-            <p>Alpha está basado en amistades que van creciendo a lo largo de las semanas, y frecuentemente acaban convirtiéndose en amistades que duran muchos años.</p>
-          </li>
-          <li class="value">
-            <h3>Dependiente</h3>
-            <p>En Alpha dependemos del Espíritu Santo porque sabemos que solo Dios es quien transforma la vida de las personas; nosotros solamente se lo presentamos a los demás.</p>
-          </li>
-        </ul>
+        <div class="carousel carousel--fade reveal" data-carousel data-interval="5000" aria-roledescription="carrusel" aria-label="Alpha es…">
+          <h2>Alpha es…</h2>
+          <div class="carousel__viewport" aria-live="off">
+            <div class="carousel__track">
+              <div class="carousel__slide" data-label="Real">
+                <h3 class="value-word">Real</h3>
+                <p class="value-text">Alpha presenta la realidad de nuestras preguntas y de quién es Jesús. En Alpha somos abiertos y auténticos, y esto permite a los invitados ser ellos mismos.</p>
+              </div>
+              <div class="carousel__slide" data-label="Relacional">
+                <h3 class="value-word">Relacional</h3>
+                <p class="value-text">Alpha está basado en amistades que van creciendo a lo largo de las semanas, y frecuentemente acaban convirtiéndose en amistades que duran muchos años.</p>
+              </div>
+              <div class="carousel__slide" data-label="Dependiente">
+                <h3 class="value-word">Dependiente</h3>
+                <p class="value-text">En Alpha dependemos del Espíritu Santo porque sabemos que solo Dios es quien transforma la vida de las personas; nosotros solamente se lo presentamos a los demás.</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel__controls">
+            <div class="carousel__dots carousel__dots--labels"></div>
+            <button type="button" class="carousel__btn" data-toggle aria-label="Pausar el pase automático"><svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <img class="wide-photo" src="assets/img/mesa-compartida.jpg" width="1920" height="1259" alt="Un grupo de personas charlando alrededor de una mesa con comida" loading="lazy">
+    <div class="wide-photo-wrap">
+      <img class="wide-photo" src="assets/img/mesa-compartida.jpg" width="1920" height="1259" alt="Un grupo de personas charlando alrededor de una mesa con comida" loading="lazy">
+    </div>
   </main>
 
   <section class="cta">
-    <div class="wrap">
+    <div class="wrap reveal">
       <div>
         <h2>¿Te apuntas al próximo Alpha?</h2>
         <p>Comenzamos el 12 de enero de 2027.</p>
       </div>
       <a class="btn btn--light" href="me-quiero-apuntar/">Me quiero apuntar</a>
-      
     </div>
   </section>
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Preguntas frecuentes | Alpha en Sanse</title>
-  <meta name="description" content="Qué es Alpha y qué pasa en cada sesión: comida, charla y debate. Gratis y abierto a todos.">
+  <meta name="description" content="Qué es Alpha y qué pasa en cada sesión: comida, charla y debate. Completamente gratis y abierto a todo el mundo.">
   <meta property="og:title" content="Preguntas frecuentes sobre Alpha">
   <meta property="og:type" content="website">
   <link rel="icon" href="../assets/img/logo-alpha.png">
@@ -12,6 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="../assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -36,44 +38,92 @@
     </section>
 
     <section class="section">
-      <div class="wrap split">
-        <h2>¿Qué es Alpha?</h2>
-        <div class="prose">
-          <p>Alpha consiste en una serie de sesiones que exploran lo fundamental de la fe cristiana para dar respuesta a las grandes preguntas de la vida. Suele durar once semanas (diez sesiones semanales con un fin de semana a la mitad).</p>
-          <p>Cada sesión explora una pregunta diferente acerca de la fe mediante una charla que está diseñada para provocar un debate que se hace en grupos pequeños. Es completamente gratis, se puede hacer en muchísimos países y en Alpha todo el mundo es bienvenido.</p>
+      <div class="wrap">
+        <div class="split">
+          <h2 class="reveal">¿Qué es Alpha?</h2>
+          <div class="prose reveal" style="--d:.1s">
+            <p>Alpha consiste en una serie de sesiones que exploran lo fundamental de la fe cristiana para dar respuesta a las grandes preguntas de la vida. Suele durar once semanas (diez sesiones semanales con un fin de semana a la mitad).</p>
+            <p>Cada sesión explora una pregunta diferente acerca de la fe mediante una charla que está diseñada para provocar un debate que se hace en grupos pequeños. Es completamente gratis, se puede hacer en muchísimos países y en Alpha todo el mundo es bienvenido.</p>
+          </div>
+        </div>
+
+        <div class="about-media reveal">
+          <figure class="about-media__img">
+            <img src="../assets/img/mesa-compartida.jpg" width="1920" height="1259" alt="Un grupo de personas charlando alrededor de una mesa con comida">
+          </figure>
+          <ul class="about-facts">
+            <li><b data-count="11">11</b><span>semanas</span></li>
+            <li><b data-count="10">10</b><span>sesiones semanales</span></li>
+            <li><b data-count="1">1</b><span>fin de semana a la mitad</span></li>
+            <li><b>Gratis</b><span>y todo el mundo es bienvenido</span></li>
+          </ul>
         </div>
       </div>
     </section>
 
     <section class="section section--mist">
       <div class="wrap">
-        <h2>¿Qué pasa en Alpha?</h2>
-        <div class="prose">
-          <p>Ningún Alpha es igual a otro, pero todos tienen tres elementos en común: comida, charla y debate.</p>
+        <h2 class="reveal">¿Qué pasa en Alpha?</h2>
+        <div class="prose reveal" style="--d:.1s">
+          <p>Ningún Alpha es igual a otro, pero todos tienen tres elementos en común: comida, charla y debate. Pulsa en cada uno para recorrer una sesión.</p>
         </div>
-        <ol class="steps">
-          <li>
-            <img src="../assets/img/comida.jpg" width="1920" height="1237" alt="Mesa con comida y bebida compartida" loading="lazy">
-            <h3>Comida</h3>
-            <p>Las sesiones comienzan con una comida, porque comer es una manera genial para conectarse y que los participantes se conozcan entre sí.</p>
-          </li>
-          <li>
-            <img src="../assets/img/charla.jpg" width="1920" height="1273" alt="Una persona viendo una charla en una tableta" loading="lazy">
-            <h3>Charla</h3>
-            <p>Las charlas exploran los aspectos básicos de la fe cristiana y están diseñadas para suscitar un debate. Generalmente duran treinta minutos y se pueden dar en vivo o usar un vídeo.</p>
-          </li>
-          <li>
-            <img src="../assets/img/debate.jpg" width="1583" height="1687" alt="Tres personas conversando en una cafetería" loading="lazy">
-            <h3>Debate</h3>
-            <p>Después de cada charla hay un debate en donde podrás compartir libremente opiniones y reflexiones sobre el tema del día.</p>
-          </li>
-        </ol>
+
+        <div class="session reveal" style="--d:.2s" data-session>
+          <div class="session__steps" role="tablist" aria-label="Partes de una sesión de Alpha">
+            <span class="session__track" aria-hidden="true"><span class="session__fill"></span></span>
+            <button class="session__tab" role="tab" id="tab-comida" aria-controls="panel-comida" aria-selected="true">
+              <span class="session__num" aria-hidden="true">1</span>
+              <span class="session__name">Comida</span>
+            </button>
+            <button class="session__tab" role="tab" id="tab-charla" aria-controls="panel-charla" aria-selected="false" tabindex="-1">
+              <span class="session__num" aria-hidden="true">2</span>
+              <span class="session__name">Charla</span>
+            </button>
+            <button class="session__tab" role="tab" id="tab-debate" aria-controls="panel-debate" aria-selected="false" tabindex="-1">
+              <span class="session__num" aria-hidden="true">3</span>
+              <span class="session__name">Debate</span>
+            </button>
+          </div>
+
+          <div class="session__panel" role="tabpanel" id="panel-comida" aria-labelledby="tab-comida">
+            <div class="session__media">
+              <img src="../assets/img/comida.jpg" width="1920" height="1237" alt="Mesa con comida y bebida compartida">
+            </div>
+            <div>
+              <h3>Comida</h3>
+              <p>Las sesiones comienzan con una comida, porque comer es una manera genial para conectarse y que los participantes se conozcan entre sí.</p>
+              <button type="button" class="btn btn--ghost session__more" data-goto="1">Después: la charla</button>
+            </div>
+          </div>
+
+          <div class="session__panel" role="tabpanel" id="panel-charla" aria-labelledby="tab-charla" hidden>
+            <div class="session__media">
+              <img src="../assets/img/charla.jpg" width="1920" height="1273" alt="Una persona viendo una charla en una tableta">
+            </div>
+            <div>
+              <h3>Charla</h3>
+              <p>Las charlas exploran los aspectos básicos de la fe cristiana y están diseñadas para suscitar un debate. Generalmente duran treinta minutos y se pueden dar en vivo o usar un vídeo.</p>
+              <button type="button" class="btn btn--ghost session__more" data-goto="2">Después: el debate</button>
+            </div>
+          </div>
+
+          <div class="session__panel" role="tabpanel" id="panel-debate" aria-labelledby="tab-debate" hidden>
+            <div class="session__media">
+              <img src="../assets/img/debate.jpg" width="1583" height="1687" alt="Tres personas conversando en una cafetería">
+            </div>
+            <div>
+              <h3>Debate</h3>
+              <p>Después de cada charla hay un debate en donde podrás compartir libremente opiniones y reflexiones sobre el tema del día.</p>
+              <a class="btn session__more" href="../me-quiero-apuntar/">Me quiero apuntar</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <section class="cta">
-    <div class="wrap">
+    <div class="wrap reveal">
       <div>
         <h2>¿Te apuntas al próximo Alpha?</h2>
         <p>Comenzamos el 12 de enero de 2027.</p>
