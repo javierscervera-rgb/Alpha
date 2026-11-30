@@ -252,7 +252,7 @@
     ko.hidden = true;
 
     var endpoint = form.getAttribute("data-endpoint") || "";
-    if (endpoint.indexOf("TU_CORREO") !== -1) {
+    if (endpoint.indexOf("https://script.google.com/") !== 0) {
       ko.hidden = false;
       ko.querySelector("p").textContent =
         "El formulario todavía no está conectado a un correo. Escríbenos directamente mientras lo activamos.";
@@ -262,13 +262,14 @@
     button.disabled = true;
     button.textContent = "Enviando…";
 
+    // Se envía como formulario normal; el script de Google guarda la fila y avisa por correo
     fetch(endpoint, {
       method: "POST",
-      headers: { Accept: "application/json" },
-      body: new FormData(form)
+      body: new URLSearchParams(new FormData(form))
     })
-      .then(function (r) {
-        if (!r.ok) throw new Error(r.status);
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (!data.ok) throw new Error(data.error || "error");
         form.reset();
         form.hidden = true;
         ok.hidden = false;

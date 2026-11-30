@@ -56,29 +56,27 @@
 
         <div>
           <form class="form reveal" style="--d:.1s" data-signup
-                data-endpoint="https://formsubmit.co/ajax/TU_CORREO@ejemplo.com">
-            <input type="hidden" name="_subject" value="Nueva inscripción en Alpha Sanse">
-            <input type="hidden" name="_template" value="table">
+                data-endpoint="PEGA_AQUI_LA_URL_DEL_SCRIPT">
             <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
             <div class="field">
               <label for="nombre">Nombre</label>
-              <input id="nombre" name="Nombre" type="text" autocomplete="name" required>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required>
             </div>
 
             <div class="field">
               <label for="correo">Correo</label>
-              <input id="correo" name="Correo" type="email" autocomplete="email" required>
+              <input id="correo" name="correo" type="email" autocomplete="email" required>
             </div>
 
             <div class="field">
               <label for="telefono">Teléfono</label>
-              <input id="telefono" name="Teléfono" type="tel" autocomplete="tel">
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel">
             </div>
 
             <div class="field">
               <label for="edad">Edad aprox.</label>
-              <select id="edad" name="Edad">
+              <select id="edad" name="edad">
                 <option value="">Elige una opción</option>
                 <option>15-25</option>
                 <option>25-35</option>
@@ -89,21 +87,21 @@
 
             <div class="field">
               <label for="comentarios">Comentarios, alergias, etc.</label>
-              <textarea id="comentarios" name="Comentarios"></textarea>
+              <textarea id="comentarios" name="comentarios"></textarea>
             </div>
 
             <div class="field">
               <label for="acompanante">¿Vienes con algún amigo/pareja/grupo?</label>
-              <textarea id="acompanante" name="Viene con" style="min-height:4.5rem"></textarea>
+              <textarea id="acompanante" name="acompanante" style="min-height:4.5rem"></textarea>
             </div>
 
             <fieldset class="field">
               <legend>Selecciona lo que mejor describa tu situación para hacer Alpha</legend>
               <div class="choices">
-                <label class="choice"><input type="checkbox" name="Situación[]" value="Me han invitado a hacer Alpha y quiero conocerlo"> Me han invitado a hacer Alpha y quiero conocerlo</label>
-                <label class="choice"><input type="checkbox" name="Situación[]" value="No estoy bautizado y quiero hacerlo"> No estoy bautizado y quiero hacerlo</label>
-                <label class="choice"><input type="checkbox" name="Situación[]" value="Aún no he hecho la Comunión y me gustaría prepararme"> Aún no he hecho la Comunión y me gustaría prepararme</label>
-                <label class="choice"><input type="checkbox" name="Situación[]" value="Quiero hacer la Confirmación y por eso me apunto"> Quiero hacer la Confirmación y por eso me apunto</label>
+                <label class="choice"><input type="checkbox" name="situacion" value="Me han invitado a hacer Alpha y quiero conocerlo"> Me han invitado a hacer Alpha y quiero conocerlo</label>
+                <label class="choice"><input type="checkbox" name="situacion" value="No estoy bautizado y quiero hacerlo"> No estoy bautizado y quiero hacerlo</label>
+                <label class="choice"><input type="checkbox" name="situacion" value="Aún no he hecho la Comunión y me gustaría prepararme"> Aún no he hecho la Comunión y me gustaría prepararme</label>
+                <label class="choice"><input type="checkbox" name="situacion" value="Quiero hacer la Confirmación y por eso me apunto"> Quiero hacer la Confirmación y por eso me apunto</label>
               </div>
             </fieldset>
 
